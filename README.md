@@ -2,7 +2,7 @@
 
 An AI support copilot that answers customer-support questions from a company's own documentation, grounded, cited, and honest about what it doesn't know.
 
-**Live demo:** [https://ai-support-pilot.vercel.app/](#) ·
+**Live demo:** [https://ai-support-pilot.vercel.app/]
 
 ---
 
